@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Supernova - Tu tienda online</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <script src="https://kit.fontawesome.com/ef3edd0573.js" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body class="bg-gray-50 flex flex-col min-h-screen">
+
+  <nav class="bg-white shadow-sm sticky top-0 z-50">
+    <div class="flex items-center justify-between px-6 py-4">
+      <h1 class="text-2xl font-bold text-red-500"><img src="recursos/logo.png" alt="Supernova - Tienda online" class="inline-block h-12 w-auto mr-2">Supernova</h1>
+      <div class="flex gap-4">
+        <button class="text-gray-600 hover:text-red-500 focus:outline-none focus:ring-2 focus:ring-red-500 rounded p-2" aria-label="Buscar productos">
+          <i class="fas fa-search text-xl"></i>
+        </button>
+        <button class="text-gray-600 hover:text-red-500 focus:outline-none focus:ring-2 focus:ring-red-500 rounded p-2" aria-label="Ver carrito de compras">
+          <i class="fas fa-shopping-cart text-xl"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="flex-1 flex flex-col gap-16 px-6 py-16">
+
+    <section class="flex flex-col items-center gap-6">
+      <h2 class="text-4xl font-bold text-center text-gray-800">Compra los mejores productos</h2>
+      <p class="text-lg text-gray-600 text-center max-w-2xl">Encuentra todo lo que necesitas en un solo lugar con ofertas increíbles</p>
+    </section>
+
+    <section class="flex flex-col gap-8 px-30 ">
+      
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="bg-white rounded-xl p-8 shadow hover:shadow-xl transition-all duration-300 cursor-pointer categorias" id="verdura"></div>
+
+        <div class="bg-white rounded-xl p-8 shadow hover:shadow-xl transition-all duration-300 cursor-pointer categorias" id="carne"></div>
+
+        <div class="bg-white rounded-xl p-8 shadow hover:shadow-xl transition-all duration-300 cursor-pointer categorias" id="higiene"></div>
+
+        <div class="bg-white rounded-xl p-8 shadow hover:shadow-xl transition-all duration-300 cursor-pointer categorias" id="limpieza"></div>
+
+        <div class="bg-white rounded-xl p-8 shadow hover:shadow-xl transition-all duration-300 cursor-pointer categorias" id="congelados"></div>
+       
+
+        <div class="bg-white rounded-xl p-8 shadow hover:shadow-xl transition-all duration-300 cursor-pointer group">
+          <div class="text-4xl mb-4 text-red-500 text-center">
+            <i class="fas fa-box"></i>
+          </div>
+          <h4 class="text-xl font-semibold text-gray-900 group-hover:text-red-500 transition-colors text-center">Otros</h4>
+          <p class="text-gray-600 text-sm mt-2 text-center">Variedad de productos especiales</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="flex flex-col gap-8">
+      <h3 class="text-3xl font-bold text-gray-800 text-center">Ofertas del día</h3>
+      
+      <div class="flex flex-wrap justify-center gap-8">
+        <a href="productos/producto_1/producto_1.html" class="bg-white rounded-xl shadow hover:shadow-xl transition-all duration-300 w-72 h-72 flex flex-col items-center justify-center group" id="producto_1">
+          <h3 class="text-red-500 font-bold text-2xl mt-2 line-through ">16,99 €</h3>
+          <h1 class="text-4xl font-bold text-yellow-300 "  style="text-shadow: 2px 2px 4px rgba(0,0,0,0.8);">14,95 €</h1>
+        </a>
+
+        <a href="productos/producto_2/producto_2.html" class="bg-white rounded-xl shadow hover:shadow-xl transition-all duration-300 w-72 h-72 flex flex-col items-center justify-center group" id="producto_2">
+          <h3 class="text-red-500 font-bold text-2xl mt-2 line-through ">1,88 €</h3>
+          <h1 class="text-4xl font-bold text-yellow-300 "  style="text-shadow: 2px 2px 4px rgba(0,0,0,0.8);">1,57 €</h1>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="bg-gray-900 text-white mt-auto">
+    <div class="flex flex-col px-6 py-12 gap-12">
+     
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+        
+        <div>
+          <h5 class="font-bold text-lg mb-4 text-red-500">Atención al cliente</h5>
+          <ul class="flex flex-col gap-3">
+            <li><a href="#" class="text-gray-300 hover:text-white transition-colors">Devoluciones</a></li>
+            <li><a href="#" class="text-gray-300 hover:text-white transition-colors">Formas de pago</a></li>
+            <li><a href="#" class="text-gray-300 hover:text-white transition-colors">Envíos</a></li>
+            <li><a href="#" class="text-gray-300 hover:text-white transition-colors">Contacto</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h5 class="font-bold text-lg mb-4 text-red-500">Información</h5>
+          <ul class="flex flex-col gap-3">
+              <li><a href="#" class="text-gray-300 hover:text-white transition-colors">Sobre nosotros</a></li>
+              <li><a href="#" class="text-gray-300 hover:text-white transition-colors">Trabaja con nosotros</a></li>
+            <li><a href="#" class="text-gray-300 hover:text-white transition-colors">Blog</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h5 class="font-bold text-lg mb-4 text-red-500">Legal</h5>
+          <ul class="flex flex-col gap-3">
+            <li><a href="#" class="text-gray-300 hover:text-white transition-colors">Términos de uso</a></li>
+            <li><a href="#" class="text-gray-300 hover:text-white transition-colors">Privacidad</a></li>
+            <li><a href="#" class="text-gray-300 hover:text-white transition-colors">Cookies</a></li>
+            <li><a href="#" class="text-gray-300 hover:text-white transition-colors">Política</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h5 class="font-bold text-lg mb-4 text-red-500">Club Supernova</h5>
+          <p class="text-gray-300 text-sm mb-4">Únete a nuestro club y obtén beneficios exclusivos</p>
+          <button class="bg-red-500 hover:bg-red-600 text-white font-semibold py-2 px-4 rounded-lg transition-colors w-full">
+            Suscribirse
+          </button>
+        </div>
+
+      </div>
+
+      <div class="border-t border-gray-700"></div>
+
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-6">
+        <div class="flex gap-6 text-2xl">
+          <a href="#" class="text-gray-300 hover:text-red-500 transition-colors" aria-label="Instagram">
+            <i class="fab fa-instagram"></i>
+          </a>
+          <a href="#" class="text-gray-300 hover:text-red-500 transition-colors" aria-label="Facebook">
+            <i class="fab fa-facebook"></i>
+          </a>
+          <a href="#" class="text-gray-300 hover:text-red-500 transition-colors" aria-label="Twitter">
+            <i class="fab fa-twitter"></i>
+          </a>
+          <a href="#" class="text-gray-300 hover:text-red-500 transition-colors" aria-label="YouTube">
+            <i class="fab fa-youtube"></i>
+          </a>
+        </div>
+        <p class="text-gray-400 text-sm">&copy; 2025 Supernova. Todos los derechos reservados a Bárbara Gómez Peñalver.</p>
+      </div>
+
+    </div>
+  </footer>
+
+</body>
+</html>

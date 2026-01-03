@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Supernova - Producto</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <script src="https://kit.fontawesome.com/ef3edd0573.js" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="producto_2.css">
+</head>
+<body class="bg-gray-50 flex flex-col min-h-screen">
+
+ <nav class="bg-white shadow-sm sticky top-0 z-50">
+    <div class="flex items-center justify-between px-6 py-4">
+      <a href="../../index.html" class="text-2xl font-bold text-red-500"><img src="../../recursos/logo.png" alt="Supernova - Tienda online" class="inline-block h-12 w-auto mr-2">Supernova</a>
+      <div class="flex gap-4">
+        <button class="text-gray-600 hover:text-red-500 focus:outline-none focus:ring-2 focus:ring-red-500 rounded p-2" aria-label="Buscar productos">
+          <i class="fas fa-search text-xl"></i>
+        </button>
+        <button class="text-gray-600 hover:text-red-500 focus:outline-none focus:ring-2 focus:ring-red-500 rounded p-2" aria-label="Ver carrito de compras">
+          <i class="fas fa-shopping-cart text-xl"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="flex-1 px-6 py-12">
+    
+    <div class="max-w-6xl mx-auto">
+      
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-12 mb-12">
+        
+        <div id="producto_imagen" class="bg-white rounded-lg shadow-md h-96 bg-cover bg-center"></div>
+
+        <div class="flex flex-col justify-center gap-6">
+          <div>
+            <h1 class="text-4xl font-bold text-gray-900 mb-4">Patatas Agria Kg</h1>
+            <p class="text-3xl font-bold text-red-500">3.49 €</p>
+          </div>
+
+          <div class="flex gap-1 text-yellow-400"> 
+            <p class="text-gray-900 font-semibold">Valoraciones: </p>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star-half-alt"></i>
+          </div>
+
+          <p class="text-gray-600 text-base leading-relaxed">
+            Nuestras patatas agria son cultivadas en tierras fértiles con métodos tradicionales que respetan el medio ambiente. Con su textura firme y sabor auténtico, son ideales para frituras, purés y guisos. Seleccionadas una a una para garantizar la máxima calidad. Perfectas para toda la familia.
+          </p>
+
+          <button class="bg-red-500 hover:bg-red-600 text-white font-bold py-3 px-6 rounded focus:outline-none focus:ring-2 focus:ring-red-500 transition-colors" aria-label="Añadir Patatas Agria al carrito">
+            Añadir al carrito
+          </button>
+        </div>
+
+      </div>
+
+      <div class="mb-12">
+        <h2 class="text-2xl font-bold text-gray-900 mb-6">Descripción detallada</h2>
+        <div class="bg-white rounded-lg shadow-md p-8">
+          <div class="text-gray-600 leading-relaxed space-y-4">
+            <div>
+              <p class="font-semibold text-gray-900">Origen y cultivo</p>
+              <p>Las patatas agria provienen de cultivos locales sostenibles en regiones de suelo fértil. Se cultivan sin pesticidas químicos agresivos, manteniendo métodos tradicionales que preservan la calidad del terreno. Cada patata es cuidadosamente seleccionada y procesada para garantizar el máximo estándar de frescura y sabor.</p>
+            </div>
+            <div>
+              <p class="font-semibold text-gray-900">Características nutricionales</p>
+              <p>Las patatas son una excelente fuente de carbohidratos complejos, fibra dietética y vitaminas del grupo B. Ricas en potasio, esencial para la salud cardiovascular, y contienen antioxidantes que benefician el organismo. Bajas en calorías cuando se preparan adecuadamente, son ideales para una dieta equilibrada.</p>
+            </div>
+            <div>
+              <p class="font-semibold text-gray-900">Usos culinarios</p>
+              <p>Perfectas para freír crujientes, hervir para ensaladas, o cocinar en guisos tradicionales. Su textura firme las hace ideales para tortillas, purés cremosos y papas gratinadas. También excelentes para asar al horno con aceite de oliva y hierbas aromáticas. Versatilidad garantizada en la cocina.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="bg-gray-900 text-white mt-auto">
+    <div class="flex flex-col px-6 py-12 gap-12">
+      
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+        
+        <div>
+          <h5 class="font-bold text-lg mb-4 text-red-500">Atención al cliente</h5>
+          <ul class="flex flex-col gap-3">
+            <li><a href="#" class="text-gray-300 hover:text-white transition-colors">Devoluciones</a></li>
+            <li><a href="#" class="text-gray-300 hover:text-white transition-colors">Formas de pago</a></li>
+            <li><a href="#" class="text-gray-300 hover:text-white transition-colors">Envíos</a></li>
+            <li><a href="#" class="text-gray-300 hover:text-white transition-colors">Contacto</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h5 class="font-bold text-lg mb-4 text-red-500">Información</h5>
+          <ul class="flex flex-col gap-3">
+            <li><a href="#" class="text-gray-300 hover:text-white transition-colors">Sobre nosotros</a></li>
+            <li><a href="#" class="text-gray-300 hover:text-white transition-colors">Trabaja con nosotros</a></li>
+            <li><a href="#" class="text-gray-300 hover:text-white transition-colors">Blog</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h5 class="font-bold text-lg mb-4 text-red-500">Legal</h5>
+          <ul class="flex flex-col gap-3">
+            <li><a href="#" class="text-gray-300 hover:text-white transition-colors">Términos de uso</a></li>
+            <li><a href="#" class="text-gray-300 hover:text-white transition-colors">Privacidad</a></li>
+            <li><a href="#" class="text-gray-300 hover:text-white transition-colors">Cookies</a></li>
+            <li><a href="#" class="text-gray-300 hover:text-white transition-colors">Política</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h5 class="font-bold text-lg mb-4 text-red-500">Club Supernova</h5>
+          <p class="text-gray-300 text-sm mb-4">Únete a nuestro club y obtén beneficios exclusivos</p>
+          <button class="bg-red-500 hover:bg-red-600 text-white font-semibold py-2 px-4 rounded-lg transition-colors w-full">
+            Suscribirse
+          </button>
+        </div>
+
+      </div>
+
+      <div class="border-t border-gray-700"></div>
+
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-6">
+        <div class="flex gap-6 text-2xl">
+          <a href="#" class="text-gray-300 hover:text-red-500 transition-colors">
+            <i class="fab fa-instagram"></i>
+          </a>
+          <a href="#" class="text-gray-300 hover:text-red-500 transition-colors">
+            <i class="fab fa-facebook"></i>
+          </a>
+          <a href="#" class="text-gray-300 hover:text-red-500 transition-colors">
+            <i class="fab fa-twitter"></i>
+          </a>
+          <a href="#" class="text-gray-300 hover:text-red-500 transition-colors">
+            <i class="fab fa-youtube"></i>
+          </a>
+        </div>
+        <p class="text-gray-400 text-sm">&copy; 2025 Supernova. Todos los derechos reservados.</p>
+      </div>
+
+    </div>
+  </footer>
+
+</body>
+</html>

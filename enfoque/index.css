@@ -1,0 +1,65 @@
+
+
+.categorias {
+    position: relative;
+    background-size: 120%;
+    background-position: center;
+    overflow: hidden;
+    transition: background-size 0.3s ease;
+    height: 175px;
+}
+
+#verdura {
+    background-image: url('recursos/verdura.png');
+}
+
+#carne {
+    background-image: url('recursos/carne.png');
+}
+
+#higiene {
+    background-image: url('recursos/higiene.png');
+}
+
+#limpieza {
+    background-image: url('recursos/limpieza.webp');
+}
+
+#congelados {
+    background-image: url('recursos/congelados.webp');
+}
+
+#producto_1{
+    background-image: url('recursos/salmon.jpg');
+}
+
+#producto_2{
+    background-image: url('recursos/patata.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.categorias::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(100deg, rgba(0, 0, 0, 0.1) 0%, rgba(0, 0, 0, 0.3) 100%);
+    backdrop-filter: blur(1px);
+    border-radius: 7px;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.categorias > * {
+    position: relative;
+    z-index: 1;
+}
+
+#verdura:hover,
+#carne:hover,
+#higiene:hover,
+#limpieza:hover,
+#congelados:hover {
+    background-size: 150%;
+}

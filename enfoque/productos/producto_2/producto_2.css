@@ -1,0 +1,6 @@
+#producto_imagen {
+    background-image: url('../../recursos/patata.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
